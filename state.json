@@ -68,9 +68,9 @@
  ],
  "events_at": "2026-11-29T12:30:39.817924+00:00",
  "month": "2026-11",
- "calls": 80,
- "last_poll": "2026-11-29T13:30:38.329751+00:00",
- "remaining": 340,
+ "calls": 81,
+ "last_poll": "2026-11-29T14:00:44.492112+00:00",
+ "remaining": 338,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -671,12 +671,12 @@
    "open_fair_prob": 0.28065,
    "open_edge": -0.0458,
    "late": "",
-   "close_time": "2026-11-29T13:30:38.329751+00:00",
+   "close_time": "2026-11-29T14:00:44.492112+00:00",
    "close_nordic_odds": 3.4,
-   "close_pinnacle_odds": 3.53,
-   "close_fair_prob": 0.27629,
-   "close_fair_odds": 3.6194,
-   "close_edge": -0.06063
+   "close_pinnacle_odds": 3.47,
+   "close_fair_prob": 0.28133,
+   "close_fair_odds": 3.5545,
+   "close_edge": -0.04347
   },
   {
    "key": "e9c2b74ecaafd494e3b2d8521b52216a|1X2 Away|lean",
@@ -690,12 +690,12 @@
    "open_fair_prob": 0.1808,
    "open_edge": -0.03272,
    "late": "",
-   "close_time": "2026-11-29T13:30:38.329751+00:00",
-   "close_nordic_odds": 5.35,
-   "close_pinnacle_odds": 5.45,
-   "close_fair_prob": 0.17826,
-   "close_fair_odds": 5.6098,
-   "close_edge": -0.04631
+   "close_time": "2026-11-29T14:00:44.492112+00:00",
+   "close_nordic_odds": 5.15,
+   "close_pinnacle_odds": 5.5,
+   "close_fair_prob": 0.1767,
+   "close_fair_odds": 5.6594,
+   "close_edge": -0.09001
   },
   {
    "key": "e12585885a7f135127f276b7f1ecdf89|1X2 Draw|lean",
@@ -709,12 +709,12 @@
    "open_fair_prob": 0.27087,
    "open_edge": -0.02486,
    "late": "",
-   "close_time": "2026-11-29T13:30:38.329751+00:00",
-   "close_nordic_odds": 3.6,
-   "close_pinnacle_odds": 3.71,
-   "close_fair_prob": 0.26262,
-   "close_fair_odds": 3.8077,
-   "close_edge": -0.05455
+   "close_time": "2026-11-29T14:00:44.492112+00:00",
+   "close_nordic_odds": 3.65,
+   "close_pinnacle_odds": 3.77,
+   "close_fair_prob": 0.25841,
+   "close_fair_odds": 3.8698,
+   "close_edge": -0.0568
   },
   {
    "key": "09bb0ba9a9025d64fed410375c0c8f80|1X2 Away|lean",
@@ -728,12 +728,12 @@
    "open_fair_prob": 0.48701,
    "open_edge": -0.02598,
    "late": "",
-   "close_time": "2026-11-29T13:30:38.329751+00:00",
-   "close_nordic_odds": 2.02,
-   "close_pinnacle_odds": 2.03,
-   "close_fair_prob": 0.48018,
-   "close_fair_odds": 2.0826,
-   "close_edge": -0.03004
+   "close_time": "2026-11-29T14:00:44.492112+00:00",
+   "close_nordic_odds": 2.0,
+   "close_pinnacle_odds": 2.05,
+   "close_fair_prob": 0.4755,
+   "close_fair_odds": 2.103,
+   "close_edge": -0.04899
   }
  ],
  "sent": [
