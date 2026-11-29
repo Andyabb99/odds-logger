@@ -375,3 +375,19 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-11-29T11:00:49.938397+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,59,pinnacle,pinnacle,3.0,Under,1.98
 2026-11-29T11:00:49.938397+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,59,pinnacle,nordicbet,2.5,Over,1.55
 2026-11-29T11:00:49.938397+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,59,pinnacle,nordicbet,2.5,Under,2.42
+2026-11-29T11:30:41.697738+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,29,pinnacle,pinnacle,3.0,Over,1.92
+2026-11-29T11:30:41.697738+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,29,pinnacle,pinnacle,3.0,Under,1.99
+2026-11-29T11:30:41.697738+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.55
+2026-11-29T11:30:41.697738+00:00,f45e9062c2f755b977c98d496c22697b,Everton - Liverpool,2026-11-29T12:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.42
+2026-11-29T11:30:41.697738+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,2.75,Over,2.12
+2026-11-29T11:30:41.697738+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,2.75,Under,1.81
+2026-11-29T11:30:41.697738+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Over,1.82
+2026-11-29T11:30:41.697738+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Under,1.98
+2026-11-29T11:30:41.697738+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,3.0,Over,1.98
+2026-11-29T11:30:41.697738+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,3.0,Under,1.93
+2026-11-29T11:30:41.697738+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Over,1.58
+2026-11-29T11:30:41.697738+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Under,2.38
+2026-11-29T11:30:41.697738+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,2.75,Over,1.87
+2026-11-29T11:30:41.697738+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,154,pinnacle,pinnacle,2.75,Under,2.04
+2026-11-29T11:30:41.697738+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Over,1.65
+2026-11-29T11:30:41.697738+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,154,pinnacle,nordicbet,2.5,Under,2.22
