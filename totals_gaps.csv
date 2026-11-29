@@ -415,3 +415,15 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-11-29T12:30:39.817924+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,94,pinnacle,pinnacle,2.75,Under,1.93
 2026-11-29T12:30:39.817924+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,94,pinnacle,nordicbet,2.5,Over,1.72
 2026-11-29T12:30:39.817924+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,94,pinnacle,nordicbet,2.5,Under,2.12
+2026-11-29T13:00:51.646430+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,2.75,Over,2.12
+2026-11-29T13:00:51.646430+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,2.75,Under,1.81
+2026-11-29T13:00:51.646430+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Over,1.82
+2026-11-29T13:00:51.646430+00:00,56ea91809ff11d3a67557a21b3371cb9,Fulham - Bournemouth,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Under,1.98
+2026-11-29T13:00:51.646430+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,3.0,Over,1.81
+2026-11-29T13:00:51.646430+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,3.0,Under,2.11
+2026-11-29T13:00:51.646430+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Over,1.5
+2026-11-29T13:00:51.646430+00:00,e9c2b74ecaafd494e3b2d8521b52216a,Brighton and Hove Albion - Newcastle United,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Under,2.58
+2026-11-29T13:00:51.646430+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,2.75,Over,2.12
+2026-11-29T13:00:51.646430+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,64,pinnacle,pinnacle,2.75,Under,1.81
+2026-11-29T13:00:51.646430+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Over,1.8
+2026-11-29T13:00:51.646430+00:00,e12585885a7f135127f276b7f1ecdf89,Crystal Palace - Hull City,2026-11-29T14:05:00Z,64,pinnacle,nordicbet,2.5,Under,2.02
