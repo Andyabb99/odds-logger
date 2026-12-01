@@ -475,3 +475,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-11-29T16:00:47.863119+00:00,d20ede55e54ed7b55fdc36ca373727c0,Arsenal - Manchester City,2026-11-29T16:30:00Z,29,pinnacle,pinnacle,2.75,Under,2.11
 2026-11-29T16:00:47.863119+00:00,d20ede55e54ed7b55fdc36ca373727c0,Arsenal - Manchester City,2026-11-29T16:30:00Z,29,pinnacle,nordicbet,2.5,Over,1.62
 2026-11-29T16:00:47.863119+00:00,d20ede55e54ed7b55fdc36ca373727c0,Arsenal - Manchester City,2026-11-29T16:30:00Z,29,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-01T17:00:53.153656+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,179,pinnacle,pinnacle,2.75,Over,1.98
+2026-12-01T17:00:53.153656+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,179,pinnacle,pinnacle,2.75,Under,1.93
+2026-12-01T17:00:53.153656+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.7
+2026-12-01T17:00:53.153656+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.15
