@@ -499,3 +499,19 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-01T19:30:39.785099+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,29,pinnacle,pinnacle,2.75,Under,1.97
 2026-12-01T19:30:39.785099+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.7
 2026-12-01T19:30:39.785099+00:00,c7aff6bfea3ca1c4b177694977831b85,Coventry City - Ipswich Town,2026-12-01T20:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.15
+2026-12-02T16:30:43.176839+00:00,836ad618789e171f7357649ce8e62b49,Chelsea - Crystal Palace,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,3.0,Over,1.86
+2026-12-02T16:30:43.176839+00:00,836ad618789e171f7357649ce8e62b49,Chelsea - Crystal Palace,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,3.0,Under,2.05
+2026-12-02T16:30:43.176839+00:00,836ad618789e171f7357649ce8e62b49,Chelsea - Crystal Palace,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Over,1.5
+2026-12-02T16:30:43.176839+00:00,836ad618789e171f7357649ce8e62b49,Chelsea - Crystal Palace,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Under,2.58
+2026-12-02T16:30:43.176839+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City - Nottingham Forest,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,2.25,Over,1.85
+2026-12-02T16:30:43.176839+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City - Nottingham Forest,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,2.25,Under,2.06
+2026-12-02T16:30:43.176839+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City - Nottingham Forest,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Over,2.08
+2026-12-02T16:30:43.176839+00:00,4bd9a6fe4abb6774b3e8700b3dbe8d00,Hull City - Nottingham Forest,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Under,1.75
+2026-12-02T16:30:43.176839+00:00,10abd18165c999264777913e42c9f96c,Manchester City - Leeds United,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,2.75,Over,1.88
+2026-12-02T16:30:43.176839+00:00,10abd18165c999264777913e42c9f96c,Manchester City - Leeds United,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,2.75,Under,2.04
+2026-12-02T16:30:43.176839+00:00,10abd18165c999264777913e42c9f96c,Manchester City - Leeds United,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Over,1.62
+2026-12-02T16:30:43.176839+00:00,10abd18165c999264777913e42c9f96c,Manchester City - Leeds United,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-02T16:30:43.176839+00:00,9629fcc970336d106d144eaa25cec853,Liverpool - Sunderland,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,3.0,Over,2.0
+2026-12-02T16:30:43.176839+00:00,9629fcc970336d106d144eaa25cec853,Liverpool - Sunderland,2026-12-02T19:30:00Z,179,pinnacle,pinnacle,3.0,Under,1.91
+2026-12-02T16:30:43.176839+00:00,9629fcc970336d106d144eaa25cec853,Liverpool - Sunderland,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Over,1.58
+2026-12-02T16:30:43.176839+00:00,9629fcc970336d106d144eaa25cec853,Liverpool - Sunderland,2026-12-02T19:30:00Z,179,pinnacle,nordicbet,2.5,Under,2.38
