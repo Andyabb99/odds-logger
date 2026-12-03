@@ -88,9 +88,9 @@
  ],
  "events_at": "2026-12-03T14:30:42.562140+00:00",
  "month": "2026-12",
- "calls": 18,
- "last_poll": "2026-12-03T18:30:48.442610+00:00",
- "remaining": 464,
+ "calls": 19,
+ "last_poll": "2026-12-03T19:00:53.550065+00:00",
+ "remaining": 462,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -944,6 +944,25 @@
    "close_fair_prob": 0.38956,
    "close_fair_odds": 2.567,
    "close_edge": -0.05726
+  },
+  {
+   "key": "0c1ccc010b185ada698661a21316696c|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-03T19:00:53.550065+00:00",
+   "match": "Tottenham Hotspur - Fulham",
+   "kickoff": "2026-12-03T20:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 1.88,
+   "open_pinnacle_odds": 1.86,
+   "open_fair_prob": 0.52166,
+   "open_edge": -0.01928,
+   "late": "",
+   "close_time": "2026-12-03T19:00:53.550065+00:00",
+   "close_nordic_odds": 1.88,
+   "close_pinnacle_odds": 1.86,
+   "close_fair_prob": 0.52166,
+   "close_fair_odds": 1.917,
+   "close_edge": -0.01928
   }
  ],
  "sent": [
@@ -1009,6 +1028,8 @@
   "lean|2198fb9aab762e9e1c8c6af4113a1d31",
   "lean|28546d4aefd5efb320c2d2ceee11b66d",
   "lean|0c405290d0f977236962e55ba90c2c04",
-  "digest|2026-12-02T20:15:00Z"
+  "digest|2026-12-02T20:15:00Z",
+  "lean|0c1ccc010b185ada698661a21316696c",
+  "digest|2026-12-03T20:00:00Z"
  ]
 }
