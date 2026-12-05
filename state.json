@@ -84,9 +84,9 @@
  ],
  "events_at": "2026-12-05T09:15:25.797970+00:00",
  "month": "2026-12",
- "calls": 25,
- "last_poll": "2026-12-05T11:30:38.001934+00:00",
- "remaining": 450,
+ "calls": 26,
+ "last_poll": "2026-12-05T12:00:47.537230+00:00",
+ "remaining": 448,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -972,12 +972,12 @@
    "open_fair_prob": 0.2722,
    "open_edge": -0.02009,
    "late": "",
-   "close_time": "2026-12-05T11:30:38.001934+00:00",
-   "close_nordic_odds": 3.6,
-   "close_pinnacle_odds": 3.58,
-   "close_fair_prob": 0.2722,
-   "close_fair_odds": 3.6738,
-   "close_edge": -0.02009
+   "close_time": "2026-12-05T12:00:47.537230+00:00",
+   "close_nordic_odds": 3.5,
+   "close_pinnacle_odds": 3.63,
+   "close_fair_prob": 0.26877,
+   "close_fair_odds": 3.7207,
+   "close_edge": -0.05932
   }
  ],
  "sent": [
