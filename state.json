@@ -82,9 +82,9 @@
  ],
  "events_at": "2026-12-05T15:15:32.600617+00:00",
  "month": "2026-12",
- "calls": 39,
- "last_poll": "2026-12-05T18:30:38.687645+00:00",
- "remaining": 422,
+ "calls": 40,
+ "last_poll": "2026-12-05T19:00:49.799182+00:00",
+ "remaining": 420,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1070,6 +1070,25 @@
    "close_fair_prob": 0.53316,
    "close_fair_odds": 1.8756,
    "close_edge": -0.04031
+  },
+  {
+   "key": "0914c4bf6d6a0d17ddd946b34b4e8912|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-05T19:00:49.799182+00:00",
+   "match": "Brentford - Manchester City",
+   "kickoff": "2026-12-05T20:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 3.3,
+   "open_pinnacle_odds": 3.32,
+   "open_fair_prob": 0.29337,
+   "open_edge": -0.03188,
+   "late": "",
+   "close_time": "2026-12-05T19:00:49.799182+00:00",
+   "close_nordic_odds": 3.3,
+   "close_pinnacle_odds": 3.32,
+   "close_fair_prob": 0.29337,
+   "close_fair_odds": 3.4087,
+   "close_edge": -0.03188
   }
  ],
  "sent": [
@@ -1147,6 +1166,8 @@
   "lean|d9b748c2294aa4a1c25edef3545c3dc1",
   "digest|2026-12-05T15:00:00Z",
   "lean|dfaf905afe62b3d0dbfe1757da362f21",
-  "digest|2026-12-05T17:30:00Z"
+  "digest|2026-12-05T17:30:00Z",
+  "lean|0914c4bf6d6a0d17ddd946b34b4e8912",
+  "digest|2026-12-05T20:00:00Z"
  ]
 }
