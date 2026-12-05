@@ -84,9 +84,9 @@
  ],
  "events_at": "2026-12-05T09:15:25.797970+00:00",
  "month": "2026-12",
- "calls": 24,
- "last_poll": "2026-12-05T11:00:51.520054+00:00",
- "remaining": 452,
+ "calls": 25,
+ "last_poll": "2026-12-05T11:30:38.001934+00:00",
+ "remaining": 450,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -959,6 +959,25 @@
    "close_fair_prob": 0.49454,
    "close_fair_odds": 2.0221,
    "close_edge": -0.05049
+  },
+  {
+   "key": "04d179c8e39e54b01cb2a4477a92b5f5|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-05T11:30:38.001934+00:00",
+   "match": "Chelsea - Liverpool",
+   "kickoff": "2026-12-05T12:30:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 3.6,
+   "open_pinnacle_odds": 3.58,
+   "open_fair_prob": 0.2722,
+   "open_edge": -0.02009,
+   "late": "",
+   "close_time": "2026-12-05T11:30:38.001934+00:00",
+   "close_nordic_odds": 3.6,
+   "close_pinnacle_odds": 3.58,
+   "close_fair_prob": 0.2722,
+   "close_fair_odds": 3.6738,
+   "close_edge": -0.02009
   }
  ],
  "sent": [
@@ -1026,6 +1045,8 @@
   "lean|0c405290d0f977236962e55ba90c2c04",
   "digest|2026-12-02T20:15:00Z",
   "lean|0c1ccc010b185ada698661a21316696c",
-  "digest|2026-12-03T20:00:00Z"
+  "digest|2026-12-03T20:00:00Z",
+  "lean|04d179c8e39e54b01cb2a4477a92b5f5",
+  "digest|2026-12-05T12:30:00Z"
  ]
 }
