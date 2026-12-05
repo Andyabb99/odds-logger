@@ -683,3 +683,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-02T20:00:51.729231+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United - Manchester United,2026-12-02T20:15:00Z,14,pinnacle,pinnacle,3.0,Under,2.04
 2026-12-02T20:00:51.729231+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United - Manchester United,2026-12-02T20:15:00Z,14,pinnacle,nordicbet,2.5,Over,1.52
 2026-12-02T20:00:51.729231+00:00,0c405290d0f977236962e55ba90c2c04,Newcastle United - Manchester United,2026-12-02T20:15:00Z,14,pinnacle,nordicbet,2.5,Under,2.5
+2026-12-05T09:30:38.504590+00:00,04d179c8e39e54b01cb2a4477a92b5f5,Chelsea - Liverpool,2026-12-05T12:30:00Z,179,pinnacle,pinnacle,3.25,Over,2.08
+2026-12-05T09:30:38.504590+00:00,04d179c8e39e54b01cb2a4477a92b5f5,Chelsea - Liverpool,2026-12-05T12:30:00Z,179,pinnacle,pinnacle,3.25,Under,1.84
+2026-12-05T09:30:38.504590+00:00,04d179c8e39e54b01cb2a4477a92b5f5,Chelsea - Liverpool,2026-12-05T12:30:00Z,179,pinnacle,nordicbet,2.5,Over,1.48
+2026-12-05T09:30:38.504590+00:00,04d179c8e39e54b01cb2a4477a92b5f5,Chelsea - Liverpool,2026-12-05T12:30:00Z,179,pinnacle,nordicbet,2.5,Under,2.65
