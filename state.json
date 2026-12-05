@@ -82,9 +82,9 @@
  ],
  "events_at": "2026-12-05T15:15:32.600617+00:00",
  "month": "2026-12",
- "calls": 34,
- "last_poll": "2026-12-05T16:00:48.213531+00:00",
- "remaining": 432,
+ "calls": 35,
+ "last_poll": "2026-12-05T16:30:41.346176+00:00",
+ "remaining": 430,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1051,6 +1051,25 @@
    "close_fair_prob": 0.12505,
    "close_fair_odds": 7.9965,
    "close_edge": -0.03708
+  },
+  {
+   "key": "dfaf905afe62b3d0dbfe1757da362f21|Under 2.5|lean",
+   "type": "lean",
+   "logged_at": "2026-12-05T16:30:41.346176+00:00",
+   "match": "Nottingham Forest - Brighton and Hove Albion",
+   "kickoff": "2026-12-05T17:30:00Z",
+   "market": "Under 2.5",
+   "open_nordic_odds": 1.82,
+   "open_pinnacle_odds": 1.84,
+   "open_fair_prob": 0.53061,
+   "open_edge": -0.03429,
+   "late": "",
+   "close_time": "2026-12-05T16:30:41.346176+00:00",
+   "close_nordic_odds": 1.82,
+   "close_pinnacle_odds": 1.84,
+   "close_fair_prob": 0.53061,
+   "close_fair_odds": 1.8846,
+   "close_edge": -0.03429
   }
  ],
  "sent": [
@@ -1126,6 +1145,8 @@
   "lean|fead8c029f933d58e55e0bd36236e87e",
   "alert|d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away",
   "lean|d9b748c2294aa4a1c25edef3545c3dc1",
-  "digest|2026-12-05T15:00:00Z"
+  "digest|2026-12-05T15:00:00Z",
+  "lean|dfaf905afe62b3d0dbfe1757da362f21",
+  "digest|2026-12-05T17:30:00Z"
  ]
 }
