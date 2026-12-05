@@ -993,3 +993,11 @@ time,event_id,match,kickoff,mins_to_kickoff,market,nordic_odds,pinnacle_odds,fai
 2026-12-05T15:00:51.438205+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,149,1X2 Draw,3.3,3.32,0.29352,-0.03138
 2026-12-05T15:00:51.438205+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,149,Over 2.5,1.98,2.05,0.47704,-0.05546
 2026-12-05T15:00:51.438205+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,149,Under 2.5,1.82,1.87,0.52296,-0.04821
+2026-12-05T15:30:38.338185+00:00,fead8c029f933d58e55e0bd36236e87e,Manchester United - Coventry City,2026-12-05T16:00:00Z,29,1X2 Away,5.2,5.43,0.17734,-0.07783
+2026-12-05T15:30:38.338185+00:00,fead8c029f933d58e55e0bd36236e87e,Manchester United - Coventry City,2026-12-05T16:00:00Z,29,1X2 Home,1.65,1.68,0.57319,-0.05424
+2026-12-05T15:30:38.338185+00:00,fead8c029f933d58e55e0bd36236e87e,Manchester United - Coventry City,2026-12-05T16:00:00Z,29,1X2 Draw,3.9,3.86,0.24947,-0.02706
+2026-12-05T15:30:38.338185+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,119,1X2 Away,2.28,2.34,0.41718,-0.04884
+2026-12-05T15:30:38.338185+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,119,1X2 Home,3.25,3.37,0.28967,-0.05857
+2026-12-05T15:30:38.338185+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,119,1X2 Draw,3.3,3.33,0.29315,-0.0326
+2026-12-05T15:30:38.338185+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,119,Over 2.5,1.98,2.05,0.47704,-0.05546
+2026-12-05T15:30:38.338185+00:00,dfaf905afe62b3d0dbfe1757da362f21,Nottingham Forest - Brighton and Hove Albion,2026-12-05T17:30:00Z,119,Under 2.5,1.82,1.87,0.52296,-0.04821
