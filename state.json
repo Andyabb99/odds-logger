@@ -75,9 +75,9 @@
  ],
  "events_at": "2026-12-06T09:45:26.531877+00:00",
  "month": "2026-12",
- "calls": 45,
- "last_poll": "2026-12-06T12:30:38.488298+00:00",
- "remaining": 410,
+ "calls": 46,
+ "last_poll": "2026-12-06T13:00:45.091274+00:00",
+ "remaining": 408,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1094,12 +1094,31 @@
    "open_pinnacle_odds": 3.62,
    "open_fair_prob": 0.26853,
    "open_edge": 0.03383,
-   "close_time": "2026-12-06T12:30:38.488298+00:00",
-   "close_nordic_odds": 3.8,
-   "close_pinnacle_odds": 3.61,
-   "close_fair_prob": 0.26907,
-   "close_fair_odds": 3.7165,
-   "close_edge": 0.02247
+   "close_time": "2026-12-06T13:00:45.091274+00:00",
+   "close_nordic_odds": 3.95,
+   "close_pinnacle_odds": 3.77,
+   "close_fair_prob": 0.25731,
+   "close_fair_odds": 3.8863,
+   "close_edge": 0.01638
+  },
+  {
+   "key": "b8725d38e30dcd0b3f19e689a65387d9|1X2 Draw|lean",
+   "type": "lean",
+   "logged_at": "2026-12-06T13:00:45.091274+00:00",
+   "match": "Everton - Fulham",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "market": "1X2 Draw",
+   "open_nordic_odds": 3.3,
+   "open_pinnacle_odds": 3.31,
+   "open_fair_prob": 0.29442,
+   "open_edge": -0.02843,
+   "late": "",
+   "close_time": "2026-12-06T13:00:45.091274+00:00",
+   "close_nordic_odds": 3.3,
+   "close_pinnacle_odds": 3.31,
+   "close_fair_prob": 0.29442,
+   "close_fair_odds": 3.3966,
+   "close_edge": -0.02843
   }
  ],
  "sent": [
@@ -1180,6 +1199,9 @@
   "digest|2026-12-05T17:30:00Z",
   "lean|0914c4bf6d6a0d17ddd946b34b4e8912",
   "digest|2026-12-05T20:00:00Z",
-  "alert|e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw"
+  "alert|e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw",
+  "lean|b8725d38e30dcd0b3f19e689a65387d9",
+  "lean|e6ead961d2200d2a81bb31c2e3e4b09b",
+  "digest|2026-12-06T14:00:00Z"
  ]
 }
