@@ -1,6 +1,7 @@
 {
  "logged": [
-  "d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away"
+  "d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away",
+  "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw"
  ],
  "events": [
   {
@@ -74,9 +75,9 @@
  ],
  "events_at": "2026-12-06T09:45:26.531877+00:00",
  "month": "2026-12",
- "calls": 41,
- "last_poll": "2026-12-05T19:30:44.507314+00:00",
- "remaining": 418,
+ "calls": 42,
+ "last_poll": "2026-12-06T11:00:46.850139+00:00",
+ "remaining": 416,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1081,6 +1082,18 @@
    "close_fair_prob": 0.28516,
    "close_fair_odds": 3.5069,
    "close_edge": -0.03047
+  },
+  {
+   "key": "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw",
+   "type": "value",
+   "logged_at": "2026-12-06T11:00:46.850139+00:00",
+   "match": "Newcastle United - Sunderland",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "market": "1X2 Draw",
+   "open_nordic_odds": 3.85,
+   "open_pinnacle_odds": 3.62,
+   "open_fair_prob": 0.26853,
+   "open_edge": 0.03383
   }
  ],
  "sent": [
@@ -1160,6 +1173,7 @@
   "lean|dfaf905afe62b3d0dbfe1757da362f21",
   "digest|2026-12-05T17:30:00Z",
   "lean|0914c4bf6d6a0d17ddd946b34b4e8912",
-  "digest|2026-12-05T20:00:00Z"
+  "digest|2026-12-05T20:00:00Z",
+  "alert|e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw"
  ]
 }
