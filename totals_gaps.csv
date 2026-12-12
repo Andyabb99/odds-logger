@@ -895,3 +895,19 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-12T14:00:47.488568+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,59,pinnacle,pinnacle,2.75,Under,2.06
 2026-12-12T14:00:47.488568+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,59,pinnacle,nordicbet,2.5,Over,1.62
 2026-12-12T14:00:47.488568+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,59,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-12T14:30:39.965627+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Over,2.01
+2026-12-12T14:30:39.965627+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Under,1.89
+2026-12-12T14:30:39.965627+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.78
+2026-12-12T14:30:39.965627+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.02
+2026-12-12T14:30:39.965627+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Over,2.01
+2026-12-12T14:30:39.965627+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Under,1.9
+2026-12-12T14:30:39.965627+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.78
+2026-12-12T14:30:39.965627+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.02
+2026-12-12T14:30:39.965627+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Over,1.85
+2026-12-12T14:30:39.965627+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,29,pinnacle,pinnacle,2.75,Under,2.06
+2026-12-12T14:30:39.965627+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.62
+2026-12-12T14:30:39.965627+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-12T14:30:39.965627+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,179,pinnacle,pinnacle,3.25,Over,2.13
+2026-12-12T14:30:39.965627+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,179,pinnacle,pinnacle,3.25,Under,1.81
+2026-12-12T14:30:39.965627+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,179,pinnacle,nordicbet,2.5,Over,1.5
+2026-12-12T14:30:39.965627+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,179,pinnacle,nordicbet,2.5,Under,2.58
