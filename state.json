@@ -87,9 +87,9 @@
  ],
  "events_at": "2026-12-12T12:15:33.536293+00:00",
  "month": "2026-12",
- "calls": 61,
- "last_poll": "2026-12-12T16:00:48.830734+00:00",
- "remaining": 378,
+ "calls": 62,
+ "last_poll": "2026-12-12T16:30:37.694946+00:00",
+ "remaining": 376,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1207,6 +1207,25 @@
    "close_fair_prob": 0.48269,
    "close_fair_odds": 2.0717,
    "close_edge": -0.04428
+  },
+  {
+   "key": "6f104e29ae14ebba34d3b1059afbb51b|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-12T16:30:37.694946+00:00",
+   "match": "Manchester City - Chelsea",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 4.85,
+   "open_pinnacle_odds": 4.9,
+   "open_fair_prob": 0.1986,
+   "open_edge": -0.03679,
+   "late": "",
+   "close_time": "2026-12-12T16:30:37.694946+00:00",
+   "close_nordic_odds": 4.85,
+   "close_pinnacle_odds": 4.9,
+   "close_fair_prob": 0.1986,
+   "close_fair_odds": 5.0353,
+   "close_edge": -0.03679
   }
  ],
  "sent": [
@@ -1296,6 +1315,8 @@
   "lean|801891db3ea7475f18fd0a6454759397",
   "lean|719efb642d4e7a8c77f8eb9bd37e0039",
   "lean|6531f078db2bf0b53d3ea3c067f0ea9d",
-  "digest|2026-12-12T15:00:00Z"
+  "digest|2026-12-12T15:00:00Z",
+  "lean|6f104e29ae14ebba34d3b1059afbb51b",
+  "digest|2026-12-12T17:30:00Z"
  ]
 }

@@ -923,3 +923,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-12T16:00:48.830734+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,89,pinnacle,pinnacle,3.25,Under,1.81
 2026-12-12T16:00:48.830734+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,89,pinnacle,nordicbet,2.5,Over,1.5
 2026-12-12T16:00:48.830734+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,89,pinnacle,nordicbet,2.5,Under,2.58
+2026-12-12T16:30:37.694946+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,59,pinnacle,pinnacle,3.25,Over,2.02
+2026-12-12T16:30:37.694946+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,59,pinnacle,pinnacle,3.25,Under,1.88
+2026-12-12T16:30:37.694946+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,59,pinnacle,nordicbet,2.5,Over,1.48
+2026-12-12T16:30:37.694946+00:00,6f104e29ae14ebba34d3b1059afbb51b,Manchester City - Chelsea,2026-12-12T17:30:00Z,59,pinnacle,nordicbet,2.5,Under,2.68
