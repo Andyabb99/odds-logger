@@ -847,3 +847,15 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-12T12:00:47.855867+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,179,pinnacle,pinnacle,2.75,Under,2.02
 2026-12-12T12:00:47.855867+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.65
 2026-12-12T12:00:47.855867+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.22
+2026-12-12T12:30:40.507148+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Over,2.04
+2026-12-12T12:30:40.507148+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Under,1.87
+2026-12-12T12:30:40.507148+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.78
+2026-12-12T12:30:40.507148+00:00,801891db3ea7475f18fd0a6454759397,Fulham - Brentford,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.02
+2026-12-12T12:30:40.507148+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Over,1.81
+2026-12-12T12:30:40.507148+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Under,2.13
+2026-12-12T12:30:40.507148+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.62
+2026-12-12T12:30:40.507148+00:00,719efb642d4e7a8c77f8eb9bd37e0039,Ipswich Town - Newcastle United,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-12T12:30:40.507148+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Over,1.84
+2026-12-12T12:30:40.507148+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,149,pinnacle,pinnacle,2.75,Under,2.08
+2026-12-12T12:30:40.507148+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.62
+2026-12-12T12:30:40.507148+00:00,6531f078db2bf0b53d3ea3c067f0ea9d,Liverpool - Leeds United,2026-12-12T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.28
