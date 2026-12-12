@@ -87,9 +87,9 @@
  ],
  "events_at": "2026-12-12T12:15:33.536293+00:00",
  "month": "2026-12",
- "calls": 56,
- "last_poll": "2026-12-12T13:30:38.656657+00:00",
- "remaining": 388,
+ "calls": 57,
+ "last_poll": "2026-12-12T14:00:47.488568+00:00",
+ "remaining": 386,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1150,6 +1150,63 @@
    "close_fair_prob": 0.22554,
    "close_fair_odds": 4.4337,
    "close_edge": -0.06399
+  },
+  {
+   "key": "801891db3ea7475f18fd0a6454759397|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-12T14:00:47.488568+00:00",
+   "match": "Fulham - Brentford",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 3.05,
+   "open_pinnacle_odds": 3.11,
+   "open_fair_prob": 0.3137,
+   "open_edge": -0.04321,
+   "late": "",
+   "close_time": "2026-12-12T14:00:47.488568+00:00",
+   "close_nordic_odds": 3.05,
+   "close_pinnacle_odds": 3.11,
+   "close_fair_prob": 0.3137,
+   "close_fair_odds": 3.1877,
+   "close_edge": -0.04321
+  },
+  {
+   "key": "719efb642d4e7a8c77f8eb9bd37e0039|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-12T14:00:47.488568+00:00",
+   "match": "Ipswich Town - Newcastle United",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 2.02,
+   "open_pinnacle_odds": 2.04,
+   "open_fair_prob": 0.47815,
+   "open_edge": -0.03414,
+   "late": "",
+   "close_time": "2026-12-12T14:00:47.488568+00:00",
+   "close_nordic_odds": 2.02,
+   "close_pinnacle_odds": 2.04,
+   "close_fair_prob": 0.47815,
+   "close_fair_odds": 2.0914,
+   "close_edge": -0.03414
+  },
+  {
+   "key": "6531f078db2bf0b53d3ea3c067f0ea9d|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-12T14:00:47.488568+00:00",
+   "match": "Liverpool - Leeds United",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 1.98,
+   "open_pinnacle_odds": 1.96,
+   "open_fair_prob": 0.49675,
+   "open_edge": -0.01644,
+   "late": "",
+   "close_time": "2026-12-12T14:00:47.488568+00:00",
+   "close_nordic_odds": 1.98,
+   "close_pinnacle_odds": 1.96,
+   "close_fair_prob": 0.49675,
+   "close_fair_odds": 2.0131,
+   "close_edge": -0.01644
   }
  ],
  "sent": [
@@ -1235,6 +1292,10 @@
   "lean|e6ead961d2200d2a81bb31c2e3e4b09b",
   "digest|2026-12-06T14:00:00Z",
   "lean|cd691e8b28d5b604d02299341205b52c",
-  "digest|2026-12-06T16:30:00Z"
+  "digest|2026-12-06T16:30:00Z",
+  "lean|801891db3ea7475f18fd0a6454759397",
+  "lean|719efb642d4e7a8c77f8eb9bd37e0039",
+  "lean|6531f078db2bf0b53d3ea3c067f0ea9d",
+  "digest|2026-12-12T15:00:00Z"
  ]
 }
