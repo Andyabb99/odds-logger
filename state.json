@@ -91,9 +91,9 @@
  ],
  "events_at": "2026-12-13T12:45:25.522756+00:00",
  "month": "2026-12",
- "calls": 72,
- "last_poll": "2026-12-13T15:00:48.888839+00:00",
- "remaining": 356,
+ "calls": 73,
+ "last_poll": "2026-12-13T15:30:43.837332+00:00",
+ "remaining": 354,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1287,6 +1287,25 @@
    "close_fair_prob": 0.45338,
    "close_fair_odds": 2.2057,
    "close_edge": -0.03883
+  },
+  {
+   "key": "df7807df6be2c01cc46b590122c1cd7c|1X2 Draw|lean",
+   "type": "lean",
+   "logged_at": "2026-12-13T15:30:43.837332+00:00",
+   "match": "Coventry City - Aston Villa",
+   "kickoff": "2026-12-13T16:30:00Z",
+   "market": "1X2 Draw",
+   "open_nordic_odds": 3.55,
+   "open_pinnacle_odds": 3.6,
+   "open_fair_prob": 0.27076,
+   "open_edge": -0.0388,
+   "late": "",
+   "close_time": "2026-12-13T15:30:43.837332+00:00",
+   "close_nordic_odds": 3.55,
+   "close_pinnacle_odds": 3.6,
+   "close_fair_prob": 0.27076,
+   "close_fair_odds": 3.6933,
+   "close_edge": -0.0388
   }
  ],
  "sent": [
@@ -1382,6 +1401,8 @@
   "lean|2c8e89da011b4cea07b855999e1af51d",
   "lean|4ca33aecfb8b326b3972b8d72f3ee179",
   "lean|34d1c7380c6c304f12e434c3c87e430f",
-  "digest|2026-12-13T14:00:00Z"
+  "digest|2026-12-13T14:00:00Z",
+  "lean|df7807df6be2c01cc46b590122c1cd7c",
+  "digest|2026-12-13T16:30:00Z"
  ]
 }
