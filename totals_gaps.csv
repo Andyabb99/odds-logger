@@ -943,3 +943,15 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-13T11:00:48.950589+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,179,pinnacle,pinnacle,2.0,Under,2.0
 2026-12-13T11:00:48.950589+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,179,pinnacle,nordicbet,2.5,Over,2.5
 2026-12-13T11:00:48.950589+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,179,pinnacle,nordicbet,2.5,Under,1.55
+2026-12-13T11:30:37.159286+00:00,2c8e89da011b4cea07b855999e1af51d,Arsenal - Bournemouth,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.75,Over,2.02
+2026-12-13T11:30:37.159286+00:00,2c8e89da011b4cea07b855999e1af51d,Arsenal - Bournemouth,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.75,Under,1.89
+2026-12-13T11:30:37.159286+00:00,2c8e89da011b4cea07b855999e1af51d,Arsenal - Bournemouth,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.75
+2026-12-13T11:30:37.159286+00:00,2c8e89da011b4cea07b855999e1af51d,Arsenal - Bournemouth,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.08
+2026-12-13T11:30:37.159286+00:00,4ca33aecfb8b326b3972b8d72f3ee179,Brighton and Hove Albion - Everton,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.75,Over,2.07
+2026-12-13T11:30:37.159286+00:00,4ca33aecfb8b326b3972b8d72f3ee179,Brighton and Hove Albion - Everton,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.75,Under,1.85
+2026-12-13T11:30:37.159286+00:00,4ca33aecfb8b326b3972b8d72f3ee179,Brighton and Hove Albion - Everton,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.8
+2026-12-13T11:30:37.159286+00:00,4ca33aecfb8b326b3972b8d72f3ee179,Brighton and Hove Albion - Everton,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.02
+2026-12-13T11:30:37.159286+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.0,Over,1.9
+2026-12-13T11:30:37.159286+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,149,pinnacle,pinnacle,2.0,Under,2.0
+2026-12-13T11:30:37.159286+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Over,2.5
+2026-12-13T11:30:37.159286+00:00,34d1c7380c6c304f12e434c3c87e430f,Sunderland - Nottingham Forest,2026-12-13T14:00:00Z,149,pinnacle,nordicbet,2.5,Under,1.55
