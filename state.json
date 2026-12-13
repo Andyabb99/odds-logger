@@ -91,9 +91,9 @@
  ],
  "events_at": "2026-12-13T06:45:25.265334+00:00",
  "month": "2026-12",
- "calls": 66,
- "last_poll": "2026-12-13T12:00:50.226928+00:00",
- "remaining": 368,
+ "calls": 67,
+ "last_poll": "2026-12-13T12:30:39.503287+00:00",
+ "remaining": 366,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
