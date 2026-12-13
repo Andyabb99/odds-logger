@@ -91,9 +91,9 @@
  ],
  "events_at": "2026-12-13T12:45:25.522756+00:00",
  "month": "2026-12",
- "calls": 77,
- "last_poll": "2026-12-13T17:30:37.007214+00:00",
- "remaining": 346,
+ "calls": 78,
+ "last_poll": "2026-12-13T18:00:52.133900+00:00",
+ "remaining": 344,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1306,6 +1306,25 @@
    "close_fair_prob": 0.26948,
    "close_fair_odds": 3.7108,
    "close_edge": -0.04333
+  },
+  {
+   "key": "547d4be26857a5298eebdcb3e90b2ffa|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-13T18:00:52.133900+00:00",
+   "match": "Crystal Palace - Manchester United",
+   "kickoff": "2026-12-13T19:00:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 2.25,
+   "open_pinnacle_odds": 2.26,
+   "open_fair_prob": 0.43135,
+   "open_edge": -0.02947,
+   "late": "",
+   "close_time": "2026-12-13T18:00:52.133900+00:00",
+   "close_nordic_odds": 2.25,
+   "close_pinnacle_odds": 2.26,
+   "close_fair_prob": 0.43135,
+   "close_fair_odds": 2.3183,
+   "close_edge": -0.02947
   }
  ],
  "sent": [
@@ -1403,6 +1422,8 @@
   "lean|34d1c7380c6c304f12e434c3c87e430f",
   "digest|2026-12-13T14:00:00Z",
   "lean|df7807df6be2c01cc46b590122c1cd7c",
-  "digest|2026-12-13T16:30:00Z"
+  "digest|2026-12-13T16:30:00Z",
+  "lean|547d4be26857a5298eebdcb3e90b2ffa",
+  "digest|2026-12-13T19:00:00Z"
  ]
 }
