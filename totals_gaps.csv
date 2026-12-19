@@ -1087,3 +1087,15 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,3.25,Under,1.99
 2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.42
 2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.85
+2026-12-19T12:30:39.623388+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,3.0,Over,1.89
+2026-12-19T12:30:39.623388+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,3.0,Under,2.01
+2026-12-19T12:30:39.623388+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.55
+2026-12-19T12:30:39.623388+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.5
+2026-12-19T12:30:39.623388+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,2.25,Over,1.87
+2026-12-19T12:30:39.623388+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,2.25,Under,2.04
+2026-12-19T12:30:39.623388+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,2.08
+2026-12-19T12:30:39.623388+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,1.75
+2026-12-19T12:30:39.623388+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,3.25,Over,1.94
+2026-12-19T12:30:39.623388+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,149,pinnacle,pinnacle,3.25,Under,1.94
+2026-12-19T12:30:39.623388+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Over,1.44
+2026-12-19T12:30:39.623388+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,149,pinnacle,nordicbet,2.5,Under,2.82
