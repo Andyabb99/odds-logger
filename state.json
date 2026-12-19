@@ -2,7 +2,8 @@
  "logged": [
   "d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away",
   "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw",
-  "071f9e0e91b0a046d4ea64ceb0634310|1X2 Away"
+  "071f9e0e91b0a046d4ea64ceb0634310|1X2 Away",
+  "f5e520d67f4c776f3b24ba967e835d4c|1X2 Away"
  ],
  "events": [
   {
@@ -88,9 +89,9 @@
  ],
  "events_at": "2026-12-19T09:30:30.783423+00:00",
  "month": "2026-12",
- "calls": 94,
- "last_poll": "2026-12-19T13:30:28.157214+00:00",
- "remaining": 312,
+ "calls": 95,
+ "last_poll": "2026-12-19T14:00:34.823948+00:00",
+ "remaining": 310,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1372,12 +1373,43 @@
    "open_pinnacle_odds": 11.29,
    "open_fair_prob": 0.08557,
    "open_edge": 0.06964,
-   "close_time": "2026-12-19T13:30:28.157214+00:00",
-   "close_nordic_odds": 13.5,
+   "close_time": "2026-12-19T14:00:34.823948+00:00",
+   "close_nordic_odds": 15.0,
    "close_pinnacle_odds": 11.28,
    "close_fair_prob": 0.08564,
    "close_fair_odds": 11.6767,
-   "close_edge": 0.15614
+   "close_edge": 0.28461
+  },
+  {
+   "key": "f5e520d67f4c776f3b24ba967e835d4c|1X2 Away",
+   "type": "value",
+   "logged_at": "2026-12-19T14:00:34.823948+00:00",
+   "match": "Bournemouth - Coventry City",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 8.1,
+   "open_pinnacle_odds": 7.33,
+   "open_fair_prob": 0.13222,
+   "open_edge": 0.07095
+  },
+  {
+   "key": "66284619d2539becc21eabc92bcfdc67|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-19T14:00:34.823948+00:00",
+   "match": "Leeds United - Fulham",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 1.85,
+   "open_pinnacle_odds": 1.88,
+   "open_fair_prob": 0.51794,
+   "open_edge": -0.04181,
+   "late": "",
+   "close_time": "2026-12-19T14:00:34.823948+00:00",
+   "close_nordic_odds": 1.85,
+   "close_pinnacle_odds": 1.88,
+   "close_fair_prob": 0.51794,
+   "close_fair_odds": 1.9307,
+   "close_edge": -0.04181
   }
  ],
  "sent": [
@@ -1482,6 +1514,11 @@
   "digest|2026-12-14T20:00:00Z",
   "lean|fc73f0c76cc7c7d2a4c371486578dddd",
   "digest|2026-12-19T12:30:00Z",
-  "alert|071f9e0e91b0a046d4ea64ceb0634310|1X2 Away"
+  "alert|071f9e0e91b0a046d4ea64ceb0634310|1X2 Away",
+  "alert|f5e520d67f4c776f3b24ba967e835d4c|1X2 Away",
+  "lean|f5e520d67f4c776f3b24ba967e835d4c",
+  "lean|66284619d2539becc21eabc92bcfdc67",
+  "lean|071f9e0e91b0a046d4ea64ceb0634310",
+  "digest|2026-12-19T15:00:00Z"
  ]
 }
