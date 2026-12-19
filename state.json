@@ -1,7 +1,8 @@
 {
  "logged": [
   "d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away",
-  "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw"
+  "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw",
+  "071f9e0e91b0a046d4ea64ceb0634310|1X2 Away"
  ],
  "events": [
   {
@@ -87,9 +88,9 @@
  ],
  "events_at": "2026-12-19T09:30:30.783423+00:00",
  "month": "2026-12",
- "calls": 92,
- "last_poll": "2026-12-19T12:30:39.623388+00:00",
- "remaining": 316,
+ "calls": 93,
+ "last_poll": "2026-12-19T13:00:35.386280+00:00",
+ "remaining": 314,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1359,6 +1360,18 @@
    "close_fair_prob": 0.2702,
    "close_fair_odds": 3.701,
    "close_edge": -0.02728
+  },
+  {
+   "key": "071f9e0e91b0a046d4ea64ceb0634310|1X2 Away",
+   "type": "value",
+   "logged_at": "2026-12-19T13:00:35.386280+00:00",
+   "match": "Manchester City - Hull City",
+   "kickoff": "2026-12-19T15:00:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 12.5,
+   "open_pinnacle_odds": 11.29,
+   "open_fair_prob": 0.08557,
+   "open_edge": 0.06964
   }
  ],
  "sent": [
@@ -1462,6 +1475,7 @@
   "lean|3687b7421ae896a7d4f204ac3a424207",
   "digest|2026-12-14T20:00:00Z",
   "lean|fc73f0c76cc7c7d2a4c371486578dddd",
-  "digest|2026-12-19T12:30:00Z"
+  "digest|2026-12-19T12:30:00Z",
+  "alert|071f9e0e91b0a046d4ea64ceb0634310|1X2 Away"
  ]
 }
