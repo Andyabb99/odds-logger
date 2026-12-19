@@ -1159,3 +1159,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-19T15:30:29.312198+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,120,pinnacle,pinnacle,3.25,Under,1.91
 2026-12-19T15:30:29.312198+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,120,pinnacle,nordicbet,2.5,Over,1.47
 2026-12-19T15:30:29.312198+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,120,pinnacle,nordicbet,2.5,Under,2.68
+2026-12-19T16:00:35.218362+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,89,pinnacle,pinnacle,3.25,Over,2.0
+2026-12-19T16:00:35.218362+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,89,pinnacle,pinnacle,3.25,Under,1.91
+2026-12-19T16:00:35.218362+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,89,pinnacle,nordicbet,2.5,Over,1.47
+2026-12-19T16:00:35.218362+00:00,6a21bda9a4928a268d1cf1c325cc4c2e,Liverpool - Tottenham Hotspur,2026-12-19T17:30:00Z,89,pinnacle,nordicbet,2.5,Under,2.68
