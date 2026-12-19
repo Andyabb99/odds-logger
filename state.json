@@ -89,9 +89,9 @@
  ],
  "events_at": "2026-12-19T09:30:30.783423+00:00",
  "month": "2026-12",
- "calls": 95,
- "last_poll": "2026-12-19T14:00:34.823948+00:00",
- "remaining": 310,
+ "calls": 96,
+ "last_poll": "2026-12-19T14:30:29.817923+00:00",
+ "remaining": 308,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1373,12 +1373,12 @@
    "open_pinnacle_odds": 11.29,
    "open_fair_prob": 0.08557,
    "open_edge": 0.06964,
-   "close_time": "2026-12-19T14:00:34.823948+00:00",
-   "close_nordic_odds": 15.0,
-   "close_pinnacle_odds": 11.28,
-   "close_fair_prob": 0.08564,
-   "close_fair_odds": 11.6767,
-   "close_edge": 0.28461
+   "close_time": "2026-12-19T14:30:29.817923+00:00",
+   "close_nordic_odds": 14.5,
+   "close_pinnacle_odds": 12.5,
+   "close_fair_prob": 0.07756,
+   "close_fair_odds": 12.8931,
+   "close_edge": 0.12463
   },
   {
    "key": "f5e520d67f4c776f3b24ba967e835d4c|1X2 Away",
@@ -1390,7 +1390,13 @@
    "open_nordic_odds": 8.1,
    "open_pinnacle_odds": 7.33,
    "open_fair_prob": 0.13222,
-   "open_edge": 0.07095
+   "open_edge": 0.07095,
+   "close_time": "2026-12-19T14:30:29.817923+00:00",
+   "close_nordic_odds": 7.8,
+   "close_pinnacle_odds": 7.9,
+   "close_fair_prob": 0.12304,
+   "close_fair_odds": 8.1277,
+   "close_edge": -0.04032
   },
   {
    "key": "66284619d2539becc21eabc92bcfdc67|1X2 Home|lean",
@@ -1404,12 +1410,12 @@
    "open_fair_prob": 0.51794,
    "open_edge": -0.04181,
    "late": "",
-   "close_time": "2026-12-19T14:00:34.823948+00:00",
-   "close_nordic_odds": 1.85,
-   "close_pinnacle_odds": 1.88,
-   "close_fair_prob": 0.51794,
-   "close_fair_odds": 1.9307,
-   "close_edge": -0.04181
+   "close_time": "2026-12-19T14:30:29.817923+00:00",
+   "close_nordic_odds": 1.9,
+   "close_pinnacle_odds": 1.93,
+   "close_fair_prob": 0.50595,
+   "close_fair_odds": 1.9765,
+   "close_edge": -0.03869
   }
  ],
  "sent": [
