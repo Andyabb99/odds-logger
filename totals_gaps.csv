@@ -1071,3 +1071,19 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-19T11:30:27.741362+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,60,pinnacle,pinnacle,3.0,Under,1.92
 2026-12-19T11:30:27.741362+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,60,pinnacle,nordicbet,2.5,Over,1.62
 2026-12-19T11:30:27.741362+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,60,pinnacle,nordicbet,2.5,Under,2.28
+2026-12-19T12:00:52.677535+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,29,pinnacle,pinnacle,3.0,Over,2.06
+2026-12-19T12:00:52.677535+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,29,pinnacle,pinnacle,3.0,Under,1.85
+2026-12-19T12:00:52.677535+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,29,pinnacle,nordicbet,2.5,Over,1.6
+2026-12-19T12:00:52.677535+00:00,fc73f0c76cc7c7d2a4c371486578dddd,Brentford - Newcastle United,2026-12-19T12:30:00Z,29,pinnacle,nordicbet,2.5,Under,2.35
+2026-12-19T12:00:52.677535+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,3.0,Over,1.89
+2026-12-19T12:00:52.677535+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,3.0,Under,2.01
+2026-12-19T12:00:52.677535+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.55
+2026-12-19T12:00:52.677535+00:00,f5e520d67f4c776f3b24ba967e835d4c,Bournemouth - Coventry City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.5
+2026-12-19T12:00:52.677535+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,2.25,Over,1.89
+2026-12-19T12:00:52.677535+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,2.25,Under,2.01
+2026-12-19T12:00:52.677535+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,2.08
+2026-12-19T12:00:52.677535+00:00,66284619d2539becc21eabc92bcfdc67,Leeds United - Fulham,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,1.75
+2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,3.25,Over,1.9
+2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,pinnacle,3.25,Under,1.99
+2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.42
+2026-12-19T12:00:52.677535+00:00,071f9e0e91b0a046d4ea64ceb0634310,Manchester City - Hull City,2026-12-19T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.85
