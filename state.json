@@ -85,9 +85,9 @@
  ],
  "events_at": "2026-12-19T15:45:23.811017+00:00",
  "month": "2026-12",
- "calls": 99,
- "last_poll": "2026-12-19T16:00:35.218362+00:00",
- "remaining": 302,
+ "calls": 100,
+ "last_poll": "2026-12-19T16:30:28.201630+00:00",
+ "remaining": 300,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1412,6 +1412,25 @@
    "close_fair_prob": 0.50595,
    "close_fair_odds": 1.9765,
    "close_edge": -0.03869
+  },
+  {
+   "key": "6a21bda9a4928a268d1cf1c325cc4c2e|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-19T16:30:28.201630+00:00",
+   "match": "Liverpool - Tottenham Hotspur",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 1.95,
+   "open_pinnacle_odds": 1.92,
+   "open_fair_prob": 0.50737,
+   "open_edge": -0.01062,
+   "late": "",
+   "close_time": "2026-12-19T16:30:28.201630+00:00",
+   "close_nordic_odds": 1.95,
+   "close_pinnacle_odds": 1.92,
+   "close_fair_prob": 0.50737,
+   "close_fair_odds": 1.9709,
+   "close_edge": -0.01062
   }
  ],
  "sent": [
@@ -1521,6 +1540,8 @@
   "lean|f5e520d67f4c776f3b24ba967e835d4c",
   "lean|66284619d2539becc21eabc92bcfdc67",
   "lean|071f9e0e91b0a046d4ea64ceb0634310",
-  "digest|2026-12-19T15:00:00Z"
+  "digest|2026-12-19T15:00:00Z",
+  "lean|6a21bda9a4928a268d1cf1c325cc4c2e",
+  "digest|2026-12-19T17:30:00Z"
  ]
 }
