@@ -87,9 +87,9 @@
  ],
  "events_at": "2026-12-19T09:30:30.783423+00:00",
  "month": "2026-12",
- "calls": 89,
- "last_poll": "2026-12-19T11:00:36.766537+00:00",
- "remaining": 322,
+ "calls": 90,
+ "last_poll": "2026-12-19T11:30:27.741362+00:00",
+ "remaining": 320,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1340,6 +1340,25 @@
    "close_fair_prob": 0.46803,
    "close_fair_odds": 2.1366,
    "close_edge": -0.05458
+  },
+  {
+   "key": "fc73f0c76cc7c7d2a4c371486578dddd|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-19T11:30:27.741362+00:00",
+   "match": "Brentford - Newcastle United",
+   "kickoff": "2026-12-19T12:30:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 3.6,
+   "open_pinnacle_odds": 3.59,
+   "open_fair_prob": 0.27084,
+   "open_edge": -0.02499,
+   "late": "",
+   "close_time": "2026-12-19T11:30:27.741362+00:00",
+   "close_nordic_odds": 3.6,
+   "close_pinnacle_odds": 3.59,
+   "close_fair_prob": 0.27084,
+   "close_fair_odds": 3.6923,
+   "close_edge": -0.02499
   }
  ],
  "sent": [
@@ -1441,6 +1460,8 @@
   "lean|547d4be26857a5298eebdcb3e90b2ffa",
   "digest|2026-12-13T19:00:00Z",
   "lean|3687b7421ae896a7d4f204ac3a424207",
-  "digest|2026-12-14T20:00:00Z"
+  "digest|2026-12-14T20:00:00Z",
+  "lean|fc73f0c76cc7c7d2a4c371486578dddd",
+  "digest|2026-12-19T12:30:00Z"
  ]
 }
