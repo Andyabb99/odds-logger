@@ -3,7 +3,8 @@
   "d9b748c2294aa4a1c25edef3545c3dc1|1X2 Away",
   "e6ead961d2200d2a81bb31c2e3e4b09b|1X2 Draw",
   "071f9e0e91b0a046d4ea64ceb0634310|1X2 Away",
-  "f5e520d67f4c776f3b24ba967e835d4c|1X2 Away"
+  "f5e520d67f4c776f3b24ba967e835d4c|1X2 Away",
+  "e659a79df5633ddadf312a6330fbc67b|1X2 Away"
  ],
  "events": [
   {
@@ -73,9 +74,9 @@
  ],
  "events_at": "2026-12-20T10:00:47.673078+00:00",
  "month": "2026-12",
- "calls": 101,
- "last_poll": "2026-12-19T17:00:40.834172+00:00",
- "remaining": 298,
+ "calls": 102,
+ "last_poll": "2026-12-20T11:00:36.197936+00:00",
+ "remaining": 296,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1419,6 +1420,18 @@
    "close_fair_prob": 0.5,
    "close_fair_odds": 2.0,
    "close_edge": -0.04
+  },
+  {
+   "key": "e659a79df5633ddadf312a6330fbc67b|1X2 Away",
+   "type": "value",
+   "logged_at": "2026-12-20T11:00:36.197936+00:00",
+   "match": "Brighton and Hove Albion - Ipswich Town",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 11.0,
+   "open_pinnacle_odds": 10.23,
+   "open_fair_prob": 0.09485,
+   "open_edge": 0.04334
   }
  ],
  "sent": [
@@ -1530,6 +1543,7 @@
   "lean|071f9e0e91b0a046d4ea64ceb0634310",
   "digest|2026-12-19T15:00:00Z",
   "lean|6a21bda9a4928a268d1cf1c325cc4c2e",
-  "digest|2026-12-19T17:30:00Z"
+  "digest|2026-12-19T17:30:00Z",
+  "alert|e659a79df5633ddadf312a6330fbc67b|1X2 Away"
  ]
 }
