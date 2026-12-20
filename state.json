@@ -74,9 +74,9 @@
  ],
  "events_at": "2026-12-20T10:00:47.673078+00:00",
  "month": "2026-12",
- "calls": 105,
- "last_poll": "2026-12-20T12:30:30.988822+00:00",
- "remaining": 290,
+ "calls": 106,
+ "last_poll": "2026-12-20T13:00:34.817993+00:00",
+ "remaining": 288,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1432,12 +1432,50 @@
    "open_pinnacle_odds": 10.23,
    "open_fair_prob": 0.09485,
    "open_edge": 0.04334,
-   "close_time": "2026-12-20T12:30:30.988822+00:00",
-   "close_nordic_odds": 10.5,
-   "close_pinnacle_odds": 10.94,
-   "close_fair_prob": 0.08868,
-   "close_fair_odds": 11.277,
-   "close_edge": -0.0689
+   "close_time": "2026-12-20T13:00:34.817993+00:00",
+   "close_nordic_odds": 11.0,
+   "close_pinnacle_odds": 11.0,
+   "close_fair_prob": 0.08826,
+   "close_fair_odds": 11.3304,
+   "close_edge": -0.02916
+  },
+  {
+   "key": "d77966ec6ba0c8de6c15541c939b1485|1X2 Draw|lean",
+   "type": "lean",
+   "logged_at": "2026-12-20T13:00:34.817993+00:00",
+   "match": "Sunderland - Crystal Palace",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "market": "1X2 Draw",
+   "open_nordic_odds": 3.1,
+   "open_pinnacle_odds": 3.16,
+   "open_fair_prob": 0.30884,
+   "open_edge": -0.0426,
+   "late": "",
+   "close_time": "2026-12-20T13:00:34.817993+00:00",
+   "close_nordic_odds": 3.1,
+   "close_pinnacle_odds": 3.16,
+   "close_fair_prob": 0.30884,
+   "close_fair_odds": 3.2379,
+   "close_edge": -0.0426
+  },
+  {
+   "key": "4f187b95a94aa710c1110225c05a7313|1X2 Draw|lean",
+   "type": "lean",
+   "logged_at": "2026-12-20T13:00:34.817993+00:00",
+   "match": "Nottingham Forest - Everton",
+   "kickoff": "2026-12-20T14:00:00Z",
+   "market": "1X2 Draw",
+   "open_nordic_odds": 3.25,
+   "open_pinnacle_odds": 3.29,
+   "open_fair_prob": 0.29693,
+   "open_edge": -0.03498,
+   "late": "",
+   "close_time": "2026-12-20T13:00:34.817993+00:00",
+   "close_nordic_odds": 3.25,
+   "close_pinnacle_odds": 3.29,
+   "close_fair_prob": 0.29693,
+   "close_fair_odds": 3.3678,
+   "close_edge": -0.03498
   }
  ],
  "sent": [
@@ -1550,6 +1588,10 @@
   "digest|2026-12-19T15:00:00Z",
   "lean|6a21bda9a4928a268d1cf1c325cc4c2e",
   "digest|2026-12-19T17:30:00Z",
-  "alert|e659a79df5633ddadf312a6330fbc67b|1X2 Away"
+  "alert|e659a79df5633ddadf312a6330fbc67b|1X2 Away",
+  "lean|e659a79df5633ddadf312a6330fbc67b",
+  "lean|d77966ec6ba0c8de6c15541c939b1485",
+  "lean|4f187b95a94aa710c1110225c05a7313",
+  "digest|2026-12-20T14:00:00Z"
  ]
 }
