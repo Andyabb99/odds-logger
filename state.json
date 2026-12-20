@@ -74,9 +74,9 @@
  ],
  "events_at": "2026-12-20T10:00:47.673078+00:00",
  "month": "2026-12",
- "calls": 110,
- "last_poll": "2026-12-20T15:00:34.615481+00:00",
- "remaining": 280,
+ "calls": 111,
+ "last_poll": "2026-12-20T15:30:31.025552+00:00",
+ "remaining": 278,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1476,6 +1476,25 @@
    "close_fair_prob": 0.30212,
    "close_fair_odds": 3.3099,
    "close_edge": -0.03321
+  },
+  {
+   "key": "62a071dd8ec7c330800083b0cec9f74c|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-20T15:30:31.025552+00:00",
+   "match": "Arsenal - Manchester United",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "market": "1X2 Away",
+   "open_nordic_odds": 7.5,
+   "open_pinnacle_odds": 7.4,
+   "open_fair_prob": 0.13125,
+   "open_edge": -0.01563,
+   "late": "",
+   "close_time": "2026-12-20T15:30:31.025552+00:00",
+   "close_nordic_odds": 7.5,
+   "close_pinnacle_odds": 7.4,
+   "close_fair_prob": 0.13125,
+   "close_fair_odds": 7.619,
+   "close_edge": -0.01563
   }
  ],
  "sent": [
@@ -1592,6 +1611,8 @@
   "lean|e659a79df5633ddadf312a6330fbc67b",
   "lean|d77966ec6ba0c8de6c15541c939b1485",
   "lean|4f187b95a94aa710c1110225c05a7313",
-  "digest|2026-12-20T14:00:00Z"
+  "digest|2026-12-20T14:00:00Z",
+  "lean|62a071dd8ec7c330800083b0cec9f74c",
+  "digest|2026-12-20T16:30:00Z"
  ]
 }
