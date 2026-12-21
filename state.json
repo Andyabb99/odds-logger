@@ -98,9 +98,9 @@
  ],
  "events_at": "2026-12-21T16:30:45.294906+00:00",
  "month": "2026-12",
- "calls": 116,
- "last_poll": "2026-12-21T18:30:29.051925+00:00",
- "remaining": 268,
+ "calls": 117,
+ "last_poll": "2026-12-21T19:00:38.319550+00:00",
+ "remaining": 266,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -1519,6 +1519,25 @@
    "close_fair_prob": 0.13738,
    "close_fair_odds": 7.2793,
    "close_edge": -0.02463
+  },
+  {
+   "key": "99bda48fd8bed04e7157ac15a1b50a9a|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-21T19:00:38.319550+00:00",
+   "match": "Chelsea - Aston Villa",
+   "kickoff": "2026-12-21T20:00:00Z",
+   "market": "1X2 Home",
+   "open_nordic_odds": 2.1,
+   "open_pinnacle_odds": 2.12,
+   "open_fair_prob": 0.46033,
+   "open_edge": -0.03331,
+   "late": "",
+   "close_time": "2026-12-21T19:00:38.319550+00:00",
+   "close_nordic_odds": 2.1,
+   "close_pinnacle_odds": 2.12,
+   "close_fair_prob": 0.46033,
+   "close_fair_odds": 2.1724,
+   "close_edge": -0.03331
   }
  ],
  "sent": [
@@ -1637,6 +1656,8 @@
   "lean|4f187b95a94aa710c1110225c05a7313",
   "digest|2026-12-20T14:00:00Z",
   "lean|62a071dd8ec7c330800083b0cec9f74c",
-  "digest|2026-12-20T16:30:00Z"
+  "digest|2026-12-20T16:30:00Z",
+  "lean|99bda48fd8bed04e7157ac15a1b50a9a",
+  "digest|2026-12-21T20:00:00Z"
  ]
 }
