@@ -25,6 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Use the latest state
+        # a run that waited in the concurrency queue was checked out at trigger time; fetch the previous run's commit
+        run: git pull --ff-only || echo "pull failed; continuing with checked-out state"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

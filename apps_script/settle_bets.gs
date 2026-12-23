@@ -1,8 +1,15 @@
 /**
  * Bet_tracker auto-settler.
- * Reads the "Bets" tab and writes ONLY column K (Result) and column L (Closing odds), and only into empty cells.
- * Column L = Pinnacle fair closing odds (bets.csv close_fair_odds) of the matching bot bet; for "Me (real)" rows the
- * bot bet on the same match/market. CLV in the sheet = my odds / column L - 1.
+ * Reads the "Bets" tab and writes ONLY column K (Result), column L (Closing odds) and the research columns M-T,
+ * and only into empty cells. Existing cells and rows are never changed.
+ * Column L = Pinnacle fair closing odds, multiplicative method (bets.csv close_fair_odds) of the matching bot bet;
+ * for "Me (real)" rows the bot bet on the same match/market. CLV in the sheet = my odds / column L - 1.
+ * Columns M-T (added Dec 2026, filled from bets.csv; headers are written once if row 1 is empty there):
+ *   M NordicBet close        NordicBet's own odds at the last pre-kickoff poll (second CLV: my odds / M - 1)
+ *   N Found (min before KO)  minutes before kickoff the bot logged the bet       (bot rows only)
+ *   O/P/Q Edge mult/power/shin  edge when logged under each fair-odds method      (bot rows only)
+ *   R/S Fair close power/shin   Pinnacle fair closing odds under power / Shin
+ *   T Fair method            method the bot used to decide the bet                (bot rows only)
  * Activity goes to the "Settle log" tab. Secrets live in Script Properties:
  *   FOOTBALL_DATA_TOKEN  - football-data.org API token
  *   GITHUB_TOKEN         - fine-grained, read-only (Contents) token for Andyabb99/odds-logger
@@ -18,7 +25,19 @@ var CFG = {
   KICKOFF_BUFFER_MIN: 30,             // closing odds are only taken this long after kickoff (bot stops updating then)
   LOG_MAX_ROWS: 1000
 };
-var COL = { DATE: 2, MATCH: 3, LEAGUE: 4, MARKET: 5, SOURCE: 10, RESULT: 11, CLOSING: 12 };
+var COL = { DATE: 2, MATCH: 3, LEAGUE: 4, MARKET: 5, SOURCE: 10, RESULT: 11, CLOSING: 12, LAST: 20 };
+
+// Research columns M-T: [column, header, bets.csv field, bot rows only?, number format]
+var EXTRA = [
+  [13, 'NordicBet close', 'close_nordic_odds', false, '0.00'],
+  [14, 'Found (min before KO)', 'open_mins_to_kickoff', true, '0'],
+  [15, 'Edge mult', 'open_edge_mult', true, '0.0%'],
+  [16, 'Edge power', 'open_edge_power', true, '0.0%'],
+  [17, 'Edge shin', 'open_edge_shin', true, '0.0%'],
+  [18, 'Fair close power', 'close_fair_odds_power', false, '0.00'],
+  [19, 'Fair close shin', 'close_fair_odds_shin', false, '0.00'],
+  [20, 'Fair method', 'fair_method', true, null]
+];
 
 // League text in column D -> football-data.org competition code (free tier). Blank league = Premier League.
 var LEAGUES = [
@@ -88,8 +107,9 @@ function run_(dry) {
     var sheet = SpreadsheetApp.getActive().getSheetByName(CFG.BETS_TAB);
     if (!sheet) throw new Error('Tab "' + CFG.BETS_TAB + '" not found');
     var n = sheet.getLastRow() - 1;
-    var rows = n < 1 ? [] : sheet.getRange(2, 1, n, COL.CLOSING).getValues().map(function (v, i) { return { r: i + 2, v: v }; });
+    var rows = n < 1 ? [] : sheet.getRange(2, 1, n, COL.LAST).getValues().map(function (v, i) { return { r: i + 2, v: v }; });
     ctx.sheet = sheet;
+    ensureHeaders_(sheet, ctx);
     var steps = [['results', settleResults_], ['closing odds', fillClosing_]];
     steps.forEach(function (s) {
       try { s[1](rows, ctx); } catch (e) { note_(ctx, null, '', s[0], '', 'ERROR: ' + e.message); }
@@ -174,6 +194,13 @@ function settle_(market, h, a) {
     case '1x2 draw': return h === a ? 'W' : 'L';
     case '1x2 away': return a > h ? 'W' : 'L';
   }
+  var ah = /^ah (home|away) ([+-]?\d+(?:\.\d+)?)$/.exec(m);  // Asian handicap, half and whole lines only
+  if (ah) {
+    var hc = parseFloat(ah[2]);
+    if (Math.abs(hc * 2 - Math.round(hc * 2)) > 1e-9) return null;  // quarter lines are not logged
+    var diff = (ah[1] === 'home' ? h - a : a - h) + hc;
+    return diff > 0 ? 'W' : diff < 0 ? 'L' : 'P';
+  }
   var t = /^(over|under) (\d+(?:\.\d+)?)$/.exec(m);  // any line: "Over 1.5", "Under 3.5", ...
   if (t) {
     var line = parseFloat(t[2]), goals = h + a;
@@ -185,9 +212,16 @@ function settle_(market, h, a) {
 
 // ---------- step 2: closing odds ----------
 
+function blank_(row, col) { return String(row.v[col - 1]).trim() === ''; }
+
+function needsExtra_(row) {
+  var bot = /^model/i.test(String(row.v[COL.SOURCE - 1]).trim());
+  return EXTRA.some(function (x) { return (bot || !x[3]) && blank_(row, x[0]); });
+}
+
 function fillClosing_(rows, ctx) {
   var pending = rows.filter(function (row) {
-    return String(row.v[COL.CLOSING - 1]).trim() === '' && parseDate_(row.v[COL.DATE - 1], ctx.ssTz) && splitMatch_(row.v[COL.MATCH - 1]);
+    return (blank_(row, COL.CLOSING) || needsExtra_(row)) && parseDate_(row.v[COL.DATE - 1], ctx.ssTz) && splitMatch_(row.v[COL.MATCH - 1]);
   });
   if (!pending.length) return;
   var res = githubFetch_('');
@@ -201,10 +235,12 @@ function fillClosing_(rows, ctx) {
   var entries = [];
   csv.slice(1).forEach(function (r) {
     var teams = splitMatch_(r[ix.match]), close = parseFloat(r[ix[CFG.CLOSING_COL]]), ko = new Date(r[ix.kickoff]);
-    if (!teams || !(close > 1) || isNaN(ko)) return;
+    if (!teams || isNaN(ko)) return;
+    var raw = {};
+    EXTRA.forEach(function (x) { raw[x[2]] = x[2] in ix ? r[ix[x[2]]] : ''; });
     entries.push({
       home: canon_(teams[0]), away: canon_(teams[1]), market: normMarket_(r[ix.market]), close: close, ko: ko,
-      date: Utilities.formatDate(ko, CFG.TZ, 'yyyy-MM-dd')
+      date: Utilities.formatDate(ko, CFG.TZ, 'yyyy-MM-dd'), raw: raw
     });
   });
 
@@ -216,7 +252,28 @@ function fillClosing_(rows, ctx) {
     if (!e) return;  // no bot bet for this match/market: leave blank
     if (Date.now() < e.ko.getTime() + CFG.KICKOFF_BUFFER_MIN * 60000) return note_(ctx, row, market, 'L', '', 'closing odds not final yet (match not started)');
     var who = /me \(real\)/i.test(String(row.v[COL.SOURCE - 1])) ? 'bot bet match for real bet' : 'bot bet';
-    writeCell_(ctx, row, COL.CLOSING, 'L', e.close, who + ', ' + CFG.CLOSING_COL);
+    if (blank_(row, COL.CLOSING) && e.close > 1) writeCell_(ctx, row, COL.CLOSING, 'L', e.close, who + ', ' + CFG.CLOSING_COL);
+    var bot = /^model/i.test(String(row.v[COL.SOURCE - 1]).trim());
+    EXTRA.forEach(function (x) {
+      if ((x[3] && !bot) || !blank_(row, x[0])) return;
+      var v = String(e.raw[x[2]] || '').trim();
+      if (v === '') return;
+      var num = parseFloat(v);
+      writeCell_(ctx, row, x[0], colLetter_(x[0]), x[4] === null || isNaN(num) ? v : num, who + ', ' + x[2]);
+    });
+  });
+}
+
+function colLetter_(c) { return String.fromCharCode(64 + c); }
+
+/** Writes the M-T headers (and number formats) once, only where row 1 is still empty. */
+function ensureHeaders_(sheet, ctx) {
+  EXTRA.forEach(function (x) {
+    var cell = sheet.getRange(1, x[0]);
+    if (!cell.isBlank()) return;
+    if (ctx.dry) { Logger.log('[DRY RUN] would write header ' + colLetter_(x[0]) + '1 = ' + x[1]); return; }
+    cell.setValue(x[1]);
+    if (x[4]) sheet.getRange(2, x[0], sheet.getMaxRows() - 1, 1).setNumberFormat(x[4]);
   });
 }
 
