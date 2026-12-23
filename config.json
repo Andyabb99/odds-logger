@@ -1,10 +1,19 @@
 {
   "min_edge": 0.03,
-  "digest_window_minutes": [45, 75],
+  "fair_method": "power",
+  "digest_window_minutes": [
+    45,
+    75
+  ],
   "late_lookback_hours": 72,
   "backfill_since": "2026-10-31",
   "window_hours": 3,
-  "min_poll_gap_minutes": 30,
+  "min_poll_gap_minutes": 60,
+  "dense_window_minutes": [
+    15,
+    75
+  ],
+  "dense_poll_gap_minutes": 15,
   "schedule_refresh_hours": 6,
   "monthly_credit_cap": 450,
   "reserve_credits": 20,
@@ -18,5 +27,17 @@
     "stake": "entry.1566288549",
     "bookmaker": "entry.1094654911",
     "source": "entry.1056838399"
+  },
+  "extra_leagues": {
+    "enabled": false,
+    "leagues": {
+      "soccer_efl_champ": "Championship"
+    }
+  },
+  "extra_markets": {
+    "enabled": false,
+    "markets": [
+      "spreads"
+    ]
   }
 }

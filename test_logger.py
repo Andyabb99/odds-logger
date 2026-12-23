@@ -85,7 +85,7 @@ os.chdir(tmp)
 logger.SNAP_FILE = "snapshots.csv"
 logger.notify = lambda text, dry: True
 posts = []
-logger.post_form = lambda home, away, ko, market, odds, test=False, source="": posts.append((home, away, ko, market, odds, source)) or True
+logger.post_form = lambda home, away, ko, market, odds, test=False, source="", league="": posts.append((home, away, ko, market, odds, source)) or True
 
 
 def read_bets():
