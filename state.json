@@ -115,9 +115,9 @@
  ],
  "events_at": "2026-12-26T13:45:22.746083+00:00",
  "month": "2026-12",
- "calls": 135,
- "last_poll": "2026-12-26T18:00:36.208863+00:00",
- "remaining": 230,
+ "calls": 136,
+ "last_poll": "2026-12-26T18:45:23.502397+00:00",
+ "remaining": 228,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2659,6 +2659,38 @@
    "close_edge_power": -0.02652,
    "close_fair_odds_shin": 1.7009,
    "close_edge_shin": -0.02993
+  },
+  {
+   "key": "ea74062cacb8d0c5b9267b578f2c63db|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-26T18:45:23.502397+00:00",
+   "match": "Newcastle United - Manchester City",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "market": "1X2 Away",
+   "late": "",
+   "fair_method": "power",
+   "league": "Premier League",
+   "open_nordic_odds": 1.92,
+   "open_pinnacle_odds": 1.97,
+   "open_fair_prob": 0.49421,
+   "open_edge": -0.05112,
+   "open_mins_to_kickoff": 75,
+   "open_edge_mult": -0.05112,
+   "open_edge_power": -0.04264,
+   "open_fair_prob_power": 0.49862,
+   "open_edge_shin": -0.04487,
+   "open_fair_prob_shin": 0.49746,
+   "close_time": "2026-12-26T18:45:23.502397+00:00",
+   "close_nordic_odds": 1.92,
+   "close_pinnacle_odds": 1.97,
+   "close_fair_prob": 0.49421,
+   "close_fair_odds": 2.0234,
+   "close_edge": -0.05112,
+   "close_edge_mult": -0.05112,
+   "close_fair_odds_power": 2.0055,
+   "close_edge_power": -0.04264,
+   "close_fair_odds_shin": 2.0102,
+   "close_edge_shin": -0.04487
   }
  ],
  "sent": [
@@ -2788,9 +2820,11 @@
   "lean|7064340b123ba9c9621fc6e531258efa",
   "digest|2026-12-26T15:00:00Z",
   "lean|680ffa7384c1137e4ff2049506e55af2",
-  "digest|2026-12-26T17:30:00Z"
+  "digest|2026-12-26T17:30:00Z",
+  "lean|ea74062cacb8d0c5b9267b578f2c63db",
+  "digest|2026-12-26T20:00:00Z"
  ],
- "credits": 270,
+ "credits": 272,
  "events_sports": [
   "soccer_epl"
  ]
