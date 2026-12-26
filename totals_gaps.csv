@@ -1291,3 +1291,19 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-21T19:30:45.041674+00:00,99bda48fd8bed04e7157ac15a1b50a9a,Chelsea - Aston Villa,2026-12-21T20:00:00Z,29,pinnacle,pinnacle,3.0,Under,1.99
 2026-12-21T19:30:45.041674+00:00,99bda48fd8bed04e7157ac15a1b50a9a,Chelsea - Aston Villa,2026-12-21T20:00:00Z,29,pinnacle,nordicbet,2.5,Over,1.55
 2026-12-21T19:30:45.041674+00:00,99bda48fd8bed04e7157ac15a1b50a9a,Chelsea - Aston Villa,2026-12-21T20:00:00Z,29,pinnacle,nordicbet,2.5,Under,2.5
+2026-12-26T12:00:33.331743+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.75,Over,1.97
+2026-12-26T12:00:33.331743+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.75,Under,1.93
+2026-12-26T12:00:33.331743+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.72
+2026-12-26T12:00:33.331743+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.12
+2026-12-26T12:00:33.331743+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,3.0,Over,1.93
+2026-12-26T12:00:33.331743+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,3.0,Under,1.98
+2026-12-26T12:00:33.331743+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.55
+2026-12-26T12:00:33.331743+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.42
+2026-12-26T12:00:33.331743+00:00,e2a2fa09d2bd02cdc67c863c701b4d39,Fulham - Brighton and Hove Albion,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.75,Over,2.08
+2026-12-26T12:00:33.331743+00:00,e2a2fa09d2bd02cdc67c863c701b4d39,Fulham - Brighton and Hove Albion,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.75,Under,1.84
+2026-12-26T12:00:33.331743+00:00,e2a2fa09d2bd02cdc67c863c701b4d39,Fulham - Brighton and Hove Albion,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.82
+2026-12-26T12:00:33.331743+00:00,e2a2fa09d2bd02cdc67c863c701b4d39,Fulham - Brighton and Hove Albion,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,1.98
+2026-12-26T12:00:33.331743+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.25,Over,1.87
+2026-12-26T12:00:33.331743+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,179,pinnacle,pinnacle,2.25,Under,2.04
+2026-12-26T12:00:33.331743+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,2.08
+2026-12-26T12:00:33.331743+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,1.75
