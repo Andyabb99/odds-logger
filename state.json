@@ -115,9 +115,9 @@
  ],
  "events_at": "2026-12-26T07:30:40.439594+00:00",
  "month": "2026-12",
- "calls": 120,
- "last_poll": "2026-12-26T10:30:42.400780+00:00",
- "remaining": 260,
+ "calls": 121,
+ "last_poll": "2026-12-26T11:15:23.508476+00:00",
+ "remaining": 258,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2467,6 +2467,38 @@
    "close_edge_power": -0.02643,
    "close_fair_odds_shin": 2.1094,
    "close_edge_shin": -0.02819
+  },
+  {
+   "key": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|Over 2.5|lean",
+   "type": "lean",
+   "logged_at": "2026-12-26T11:15:23.508476+00:00",
+   "match": "Aston Villa - Leeds United",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "market": "Over 2.5",
+   "late": "",
+   "fair_method": "power",
+   "league": "Premier League",
+   "open_nordic_odds": 1.82,
+   "open_pinnacle_odds": 1.84,
+   "open_fair_prob": 0.53061,
+   "open_edge": -0.03429,
+   "open_mins_to_kickoff": 75,
+   "open_edge_mult": -0.03429,
+   "open_edge_power": -0.03229,
+   "open_fair_prob_power": 0.53171,
+   "open_edge_shin": -0.03293,
+   "open_fair_prob_shin": 0.53135,
+   "close_time": "2026-12-26T11:15:23.508476+00:00",
+   "close_nordic_odds": 1.82,
+   "close_pinnacle_odds": 1.84,
+   "close_fair_prob": 0.53061,
+   "close_fair_odds": 1.8846,
+   "close_edge": -0.03429,
+   "close_edge_mult": -0.03429,
+   "close_fair_odds_power": 1.8807,
+   "close_edge_power": -0.03229,
+   "close_fair_odds_shin": 1.882,
+   "close_edge_shin": -0.03293
   }
  ],
  "sent": [
@@ -2587,9 +2619,11 @@
   "lean|62a071dd8ec7c330800083b0cec9f74c",
   "digest|2026-12-20T16:30:00Z",
   "lean|99bda48fd8bed04e7157ac15a1b50a9a",
-  "digest|2026-12-21T20:00:00Z"
+  "digest|2026-12-21T20:00:00Z",
+  "lean|9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+  "digest|2026-12-26T12:30:00Z"
  ],
- "credits": 240,
+ "credits": 242,
  "events_sports": [
   "soccer_epl"
  ]
