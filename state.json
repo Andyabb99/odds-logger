@@ -115,9 +115,9 @@
  ],
  "events_at": "2026-12-26T13:45:22.746083+00:00",
  "month": "2026-12",
- "calls": 131,
- "last_poll": "2026-12-26T16:15:25.400590+00:00",
- "remaining": 238,
+ "calls": 132,
+ "last_poll": "2026-12-26T16:30:30.489566+00:00",
+ "remaining": 236,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2648,17 +2648,17 @@
    "open_fair_prob_power": 0.64802,
    "open_edge_shin": -0.03271,
    "open_fair_prob_shin": 0.64486,
-   "close_time": "2026-12-26T16:15:25.400590+00:00",
-   "close_nordic_odds": 1.5,
-   "close_pinnacle_odds": 1.52,
-   "close_fair_prob": 0.63765,
-   "close_fair_odds": 1.5683,
-   "close_edge": -0.04353,
-   "close_edge_mult": -0.04353,
-   "close_fair_odds_power": 1.5432,
-   "close_edge_power": -0.02796,
-   "close_fair_odds_shin": 1.5507,
-   "close_edge_shin": -0.03271
+   "close_time": "2026-12-26T16:30:30.489566+00:00",
+   "close_nordic_odds": 1.6,
+   "close_pinnacle_odds": 1.59,
+   "close_fair_prob": 0.61127,
+   "close_fair_odds": 1.6359,
+   "close_edge": -0.02197,
+   "close_edge_mult": -0.02197,
+   "close_fair_odds_power": 1.6134,
+   "close_edge_power": -0.00833,
+   "close_fair_odds_shin": 1.6201,
+   "close_edge_shin": -0.01238
   }
  ],
  "sent": [
@@ -2790,7 +2790,7 @@
   "lean|680ffa7384c1137e4ff2049506e55af2",
   "digest|2026-12-26T17:30:00Z"
  ],
- "credits": 262,
+ "credits": 264,
  "events_sports": [
   "soccer_epl"
  ]
