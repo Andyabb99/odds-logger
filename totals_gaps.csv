@@ -1319,3 +1319,15 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-26T13:00:52.557824+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,119,pinnacle,pinnacle,2.25,Under,2.01
 2026-12-26T13:00:52.557824+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,119,pinnacle,nordicbet,2.5,Over,2.12
 2026-12-26T13:00:52.557824+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,119,pinnacle,nordicbet,2.5,Under,1.72
+2026-12-26T13:45:22.746083+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,2.75,Over,1.96
+2026-12-26T13:45:22.746083+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,2.75,Under,1.94
+2026-12-26T13:45:22.746083+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Over,1.72
+2026-12-26T13:45:22.746083+00:00,0b8ecdf8f5e3a8d2aed9fb8c890c0f25,Tottenham Hotspur - Bournemouth,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Under,2.12
+2026-12-26T13:45:22.746083+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,3.0,Over,1.91
+2026-12-26T13:45:22.746083+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,3.0,Under,2.0
+2026-12-26T13:45:22.746083+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Over,1.55
+2026-12-26T13:45:22.746083+00:00,a9308d139486c3c9767c76add61aada4,Ipswich Town - Brentford,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Under,2.5
+2026-12-26T13:45:22.746083+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,2.25,Over,1.89
+2026-12-26T13:45:22.746083+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,75,pinnacle,pinnacle,2.25,Under,2.01
+2026-12-26T13:45:22.746083+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Over,2.12
+2026-12-26T13:45:22.746083+00:00,7064340b123ba9c9621fc6e531258efa,Everton - Sunderland,2026-12-26T15:00:00Z,75,pinnacle,nordicbet,2.5,Under,1.72
