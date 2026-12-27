@@ -125,9 +125,9 @@
  ],
  "events_at": "2026-12-27T14:30:31.071838+00:00",
  "month": "2026-12",
- "calls": 146,
- "last_poll": "2026-12-27T14:30:31.071838+00:00",
- "remaining": 208,
+ "calls": 147,
+ "last_poll": "2026-12-27T15:15:22.691133+00:00",
+ "remaining": 206,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2733,6 +2733,38 @@
    "close_edge_power": -0.01634,
    "close_fair_odds_shin": 1.654,
    "close_edge_shin": -0.02055
+  },
+  {
+   "key": "5b74cd66d034e40568553b0e702b69f1|1X2 Home|lean",
+   "type": "lean",
+   "logged_at": "2026-12-27T15:15:22.691133+00:00",
+   "match": "Manchester United - Nottingham Forest",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "market": "1X2 Home",
+   "late": "",
+   "fair_method": "power",
+   "league": "Premier League",
+   "open_nordic_odds": 2.1,
+   "open_pinnacle_odds": 2.11,
+   "open_fair_prob": 0.46208,
+   "open_edge": -0.02964,
+   "open_mins_to_kickoff": 75,
+   "open_edge_mult": -0.02964,
+   "open_edge_power": -0.02273,
+   "open_fair_prob_power": 0.46537,
+   "open_edge_shin": -0.02446,
+   "open_fair_prob_shin": 0.46454,
+   "close_time": "2026-12-27T15:15:22.691133+00:00",
+   "close_nordic_odds": 2.1,
+   "close_pinnacle_odds": 2.11,
+   "close_fair_prob": 0.46208,
+   "close_fair_odds": 2.1641,
+   "close_edge": -0.02964,
+   "close_edge_mult": -0.02964,
+   "close_fair_odds_power": 2.1488,
+   "close_edge_power": -0.02273,
+   "close_fair_odds_shin": 2.1527,
+   "close_edge_shin": -0.02446
   }
  ],
  "sent": [
@@ -2866,9 +2898,11 @@
   "lean|ea74062cacb8d0c5b9267b578f2c63db",
   "digest|2026-12-26T20:00:00Z",
   "lean|35e5fdddd98872b3c4efe4a58ce46563",
-  "digest|2026-12-27T14:00:00Z"
+  "digest|2026-12-27T14:00:00Z",
+  "lean|5b74cd66d034e40568553b0e702b69f1",
+  "digest|2026-12-27T16:30:00Z"
  ],
- "credits": 292,
+ "credits": 294,
  "events_sports": [
   "soccer_epl"
  ]
