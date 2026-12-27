@@ -1455,3 +1455,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-27T15:30:27.882949+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,60,pinnacle,pinnacle,2.75,Under,2.09
 2026-12-27T15:30:27.882949+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,60,pinnacle,nordicbet,2.5,Over,1.58
 2026-12-27T15:30:27.882949+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,60,pinnacle,nordicbet,2.5,Under,2.38
+2026-12-27T15:45:27.453253+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,45,pinnacle,pinnacle,3.0,Over,1.99
+2026-12-27T15:45:27.453253+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,45,pinnacle,pinnacle,3.0,Under,1.92
+2026-12-27T15:45:27.453253+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,45,pinnacle,nordicbet,2.5,Over,1.6
+2026-12-27T15:45:27.453253+00:00,5b74cd66d034e40568553b0e702b69f1,Manchester United - Nottingham Forest,2026-12-27T16:30:00Z,45,pinnacle,nordicbet,2.5,Under,2.35
