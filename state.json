@@ -125,9 +125,9 @@
  ],
  "events_at": "2026-12-27T14:30:31.071838+00:00",
  "month": "2026-12",
- "calls": 151,
- "last_poll": "2026-12-27T17:00:36.743140+00:00",
- "remaining": 198,
+ "calls": 152,
+ "last_poll": "2026-12-27T17:45:23.782754+00:00",
+ "remaining": 196,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2765,6 +2765,38 @@
    "close_edge_power": -0.0148,
    "close_fair_odds_shin": 2.0136,
    "close_edge_shin": -0.01667
+  },
+  {
+   "key": "66cb0f1b125af7ca4659af3183762b24|1X2 Away|lean",
+   "type": "lean",
+   "logged_at": "2026-12-27T17:45:23.782754+00:00",
+   "match": "Crystal Palace - Arsenal",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "market": "1X2 Away",
+   "late": "",
+   "fair_method": "power",
+   "league": "Premier League",
+   "open_nordic_odds": 1.41,
+   "open_pinnacle_odds": 1.39,
+   "open_fair_prob": 0.6973,
+   "open_edge": -0.01681,
+   "open_mins_to_kickoff": 75,
+   "open_edge_mult": -0.01681,
+   "open_edge_power": 0.00094,
+   "open_fair_prob_power": 0.70989,
+   "open_edge_shin": -0.00466,
+   "open_fair_prob_shin": 0.70591,
+   "close_time": "2026-12-27T17:45:23.782754+00:00",
+   "close_nordic_odds": 1.41,
+   "close_pinnacle_odds": 1.39,
+   "close_fair_prob": 0.6973,
+   "close_fair_odds": 1.4341,
+   "close_edge": -0.01681,
+   "close_edge_mult": -0.01681,
+   "close_fair_odds_power": 1.4087,
+   "close_edge_power": 0.00094,
+   "close_fair_odds_shin": 1.4166,
+   "close_edge_shin": -0.00466
   }
  ],
  "sent": [
@@ -2900,9 +2932,11 @@
   "lean|35e5fdddd98872b3c4efe4a58ce46563",
   "digest|2026-12-27T14:00:00Z",
   "lean|5b74cd66d034e40568553b0e702b69f1",
-  "digest|2026-12-27T16:30:00Z"
+  "digest|2026-12-27T16:30:00Z",
+  "lean|66cb0f1b125af7ca4659af3183762b24",
+  "digest|2026-12-27T19:00:00Z"
  ],
- "credits": 302,
+ "credits": 304,
  "events_sports": [
   "soccer_epl"
  ]
