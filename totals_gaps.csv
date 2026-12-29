@@ -1523,3 +1523,11 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2026-12-29T18:45:23.533328+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,90,pinnacle,pinnacle,3.0,Under,1.92
 2026-12-29T18:45:23.533328+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,90,pinnacle,nordicbet,2.5,Over,1.58
 2026-12-29T18:45:23.533328+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,90,pinnacle,nordicbet,2.5,Under,2.38
+2026-12-29T19:00:43.493491+00:00,7b8e9fbe2e01f6d226912da50200056b,Tottenham Hotspur - Brighton and Hove Albion,2026-12-29T19:30:00Z,29,pinnacle,pinnacle,2.75,Over,2.14
+2026-12-29T19:00:43.493491+00:00,7b8e9fbe2e01f6d226912da50200056b,Tottenham Hotspur - Brighton and Hove Albion,2026-12-29T19:30:00Z,29,pinnacle,pinnacle,2.75,Under,1.8
+2026-12-29T19:00:43.493491+00:00,7b8e9fbe2e01f6d226912da50200056b,Tottenham Hotspur - Brighton and Hove Albion,2026-12-29T19:30:00Z,29,pinnacle,nordicbet,2.5,Over,1.85
+2026-12-29T19:00:43.493491+00:00,7b8e9fbe2e01f6d226912da50200056b,Tottenham Hotspur - Brighton and Hove Albion,2026-12-29T19:30:00Z,29,pinnacle,nordicbet,2.5,Under,1.95
+2026-12-29T19:00:43.493491+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,74,pinnacle,pinnacle,3.0,Over,2.0
+2026-12-29T19:00:43.493491+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,74,pinnacle,pinnacle,3.0,Under,1.91
+2026-12-29T19:00:43.493491+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,74,pinnacle,nordicbet,2.5,Over,1.58
+2026-12-29T19:00:43.493491+00:00,bcbe960e6a5b39536305f784e72be6c9,Everton - Manchester City,2026-12-29T20:15:00Z,74,pinnacle,nordicbet,2.5,Under,2.38
