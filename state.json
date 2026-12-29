@@ -110,9 +110,9 @@
  ],
  "events_at": "2026-12-29T15:30:33.107368+00:00",
  "month": "2026-12",
- "calls": 156,
- "last_poll": "2026-12-29T16:30:50.718797+00:00",
- "remaining": 188,
+ "calls": 157,
+ "last_poll": "2026-12-29T17:30:43.892447+00:00",
+ "remaining": 186,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -2921,7 +2921,7 @@
   "lean|66cb0f1b125af7ca4659af3183762b24",
   "digest|2026-12-27T19:00:00Z"
  ],
- "credits": 312,
+ "credits": 314,
  "events_sports": [
   "soccer_epl"
  ]
