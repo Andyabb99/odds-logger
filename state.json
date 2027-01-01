@@ -109,8 +109,8 @@
   }
  ],
  "events_at": "2026-12-31T23:00:35.502270+00:00",
- "month": "2026-12",
- "calls": 173,
+ "month": "2027-01",
+ "calls": 0,
  "last_poll": "2026-12-30T19:45:23.329447+00:00",
  "remaining": 154,
  "bets": [
@@ -3255,7 +3255,7 @@
   "lean|9c2249676e25040a6e28e430b8067ed3",
   "digest|2026-12-30T20:15:00Z"
  ],
- "credits": 346,
+ "credits": 0,
  "events_sports": [
   "soccer_epl"
  ]
