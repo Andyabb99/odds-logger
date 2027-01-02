@@ -1695,3 +1695,7 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2027-01-01T19:30:24.390513+00:00,13207f9928ae7f8b9c7649a7cd22d9db,Leeds United - Everton,2027-01-01T20:00:00Z,30,pinnacle,pinnacle,2.25,Under,1.86
 2027-01-01T19:30:24.390513+00:00,13207f9928ae7f8b9c7649a7cd22d9db,Leeds United - Everton,2027-01-01T20:00:00Z,30,pinnacle,nordicbet,2.5,Over,2.35
 2027-01-01T19:30:24.390513+00:00,13207f9928ae7f8b9c7649a7cd22d9db,Leeds United - Everton,2027-01-01T20:00:00Z,30,pinnacle,nordicbet,2.5,Under,1.6
+2027-01-02T09:30:24.969632+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,180,pinnacle,pinnacle,3.25,Over,2.06
+2027-01-02T09:30:24.969632+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,180,pinnacle,pinnacle,3.25,Under,1.85
+2027-01-02T09:30:24.969632+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,180,pinnacle,nordicbet,2.5,Over,1.5
+2027-01-02T09:30:24.969632+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,180,pinnacle,nordicbet,2.5,Under,2.58
