@@ -105,9 +105,9 @@
  ],
  "events_at": "2027-01-02T12:00:50.710786+00:00",
  "month": "2027-01",
- "calls": 12,
- "last_poll": "2027-01-02T12:00:50.710786+00:00",
- "remaining": 476,
+ "calls": 13,
+ "last_poll": "2027-01-02T13:00:29.566682+00:00",
+ "remaining": 474,
  "bets": [
   {
    "key": "6a3819cdbe2ba2fe5a3d8f9b4b459965|1X2 Draw|lean",
@@ -3318,7 +3318,7 @@
   "lean|463e4b62d1ce56e5db8c960ad4543782",
   "digest|2027-01-02T12:30:00Z"
  ],
- "credits": 24,
+ "credits": 26,
  "events_sports": [
   "soccer_epl"
  ]
