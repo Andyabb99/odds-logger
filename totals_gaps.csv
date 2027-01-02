@@ -1715,3 +1715,23 @@ time,event_id,match,kickoff,mins_to_kickoff,missing,book,point,outcome,price
 2027-01-02T11:45:18.213525+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,45,pinnacle,pinnacle,3.0,Under,2.05
 2027-01-02T11:45:18.213525+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,45,pinnacle,nordicbet,2.5,Over,1.52
 2027-01-02T11:45:18.213525+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,45,pinnacle,nordicbet,2.5,Under,2.5
+2027-01-02T12:00:50.710786+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,29,pinnacle,pinnacle,3.0,Over,1.86
+2027-01-02T12:00:50.710786+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,29,pinnacle,pinnacle,3.0,Under,2.05
+2027-01-02T12:00:50.710786+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,29,pinnacle,nordicbet,2.5,Over,1.52
+2027-01-02T12:00:50.710786+00:00,463e4b62d1ce56e5db8c960ad4543782,Brighton and Hove Albion - Manchester United,2027-01-02T12:30:00Z,29,pinnacle,nordicbet,2.5,Under,2.5
+2027-01-02T12:00:50.710786+00:00,b8a1f873d3951ef7d81eac51e422e5e3,Arsenal - Ipswich Town,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,3.0,Over,1.88
+2027-01-02T12:00:50.710786+00:00,b8a1f873d3951ef7d81eac51e422e5e3,Arsenal - Ipswich Town,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,3.0,Under,2.01
+2027-01-02T12:00:50.710786+00:00,b8a1f873d3951ef7d81eac51e422e5e3,Arsenal - Ipswich Town,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.52
+2027-01-02T12:00:50.710786+00:00,b8a1f873d3951ef7d81eac51e422e5e3,Arsenal - Ipswich Town,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.5
+2027-01-02T12:00:50.710786+00:00,65fb374c9824e5fc73c075002d5bf2d9,Brentford - Crystal Palace,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,2.75,Over,1.88
+2027-01-02T12:00:50.710786+00:00,65fb374c9824e5fc73c075002d5bf2d9,Brentford - Crystal Palace,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,2.75,Under,2.03
+2027-01-02T12:00:50.710786+00:00,65fb374c9824e5fc73c075002d5bf2d9,Brentford - Crystal Palace,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.62
+2027-01-02T12:00:50.710786+00:00,65fb374c9824e5fc73c075002d5bf2d9,Brentford - Crystal Palace,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,2.25
+2027-01-02T12:00:50.710786+00:00,0adfaae378e6b3c226a470a9b771409e,Liverpool - Coventry City,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,3.5,Over,1.85
+2027-01-02T12:00:50.710786+00:00,0adfaae378e6b3c226a470a9b771409e,Liverpool - Coventry City,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,3.5,Under,2.05
+2027-01-02T12:00:50.710786+00:00,0adfaae378e6b3c226a470a9b771409e,Liverpool - Coventry City,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,1.32
+2027-01-02T12:00:50.710786+00:00,0adfaae378e6b3c226a470a9b771409e,Liverpool - Coventry City,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,3.4
+2027-01-02T12:00:50.710786+00:00,ffc65ae8ead9100f9beb4b2f1733b70f,Sunderland - Hull City,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,2.0,Over,1.99
+2027-01-02T12:00:50.710786+00:00,ffc65ae8ead9100f9beb4b2f1733b70f,Sunderland - Hull City,2027-01-02T15:00:00Z,179,pinnacle,pinnacle,2.0,Under,1.92
+2027-01-02T12:00:50.710786+00:00,ffc65ae8ead9100f9beb4b2f1733b70f,Sunderland - Hull City,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Over,2.62
+2027-01-02T12:00:50.710786+00:00,ffc65ae8ead9100f9beb4b2f1733b70f,Sunderland - Hull City,2027-01-02T15:00:00Z,179,pinnacle,nordicbet,2.5,Under,1.49
